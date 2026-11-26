@@ -93,7 +93,19 @@ h2 {
 
 /* Clases */
 .subtabs { display: flex; justify-content: center; margin: 0 0 40px; }
-.subtab { padding: 12px 28px; border: 1px solid var(--gold); font-size: .72rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--carbon); background: var(--gold); }
+.subtab { padding: 12px 28px; border: 1px solid rgba(167, 141, 88, .5); font-size: .72rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); background: transparent; text-decoration: none; transition: background .2s, color .2s; }
+.subtab:hover { color: var(--gold-soft); }
+.subtab.is-on, body:has(#ocultas:target) .subtab-b { color: var(--carbon); background: var(--gold); border-color: var(--gold); }
+body:has(#ocultas:target) .subtab-a.is-on { color: var(--muted); background: transparent; border-color: rgba(167, 141, 88, .5); }
+.class-panel { display: none; scroll-margin-top: 90px; }
+#iniciales { display: block; }
+body:has(#ocultas:target) #ocultas { display: block; }
+body:has(#ocultas:target) #iniciales { display: none; }
+.hidden-intro { margin: 0 auto 32px; max-width: 560px; text-align: center; color: var(--muted); }
+.hidden-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.hidden-card { padding: 28px 24px; background: var(--carbon-2); border: 1px dashed rgba(167, 141, 88, .4); }
+.hidden-card h3 { margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.5rem; color: var(--cream); }
+.hidden-card p { margin: 8px 0 0; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-deep); }
 .class-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: rgba(167, 141, 88, .18); border: 1px solid rgba(167, 141, 88, .18); }
 .class-card { padding: 36px 30px; background: var(--carbon-2); }
 .class-card h3 { margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.9rem; color: var(--cream); }

@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Clases · Thalandor Online</title>
-<meta name="description" content="Las cinco clases iniciales de Thalandor Online y sus habilidades." />
+<meta name="description" content="Las cinco clases iniciales de Thalandor Online, sus habilidades y sus mejoras de clase." />
 <meta name="theme-color" content="#0c0c0c" />
 <link rel="icon" href="/thalandor/icono.png" type="image/png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -35,57 +35,98 @@
       <div class="subtabs" role="tablist">
         <span class="subtab" role="tab" aria-selected="true">Iniciales</span>
       </div>
-      <div class="class-grid">
+      <div class="class-list">
 
-        <article class="class-card">
-          <h3>Guerrero</h3>
-          <p class="class-desc">Lucha cuerpo a cuerpo con armas pesadas y escudo, y aguanta los golpes.</p>
-          <ul class="abilities">
-            <li><img src="/thalandor/iconos/slash.png" alt="" /><div><strong>Tajo</strong><span>Golpe en arco frontal. Genera ira.</span></div></li>
-            <li><img src="/thalandor/iconos/brutal.png" alt="" /><div><strong>Golpe brutal</strong><span>Gasta ira: un gran golpe al enemigo que tienes delante.</span></div></li>
-            <li><img src="/thalandor/iconos/charge.png" alt="" /><div><strong>Carga</strong><span>Te lanzas hacia el cursor y aturdes 1 s a los enemigos donde llegas.</span></div></li>
-          </ul>
-        </article>
+        <details class="class-card">
+          <summary><span class="class-name">Guerrero</span><span class="class-role">Tanque o daño cuerpo a cuerpo</span></summary>
+          <div class="class-body">
+            <p class="class-desc">Lucha cuerpo a cuerpo con armas pesadas y escudo, y aguanta los golpes. Recurso: ira.</p>
+            <h4>Habilidades iniciales</h4>
+            <ul class="abilities">
+              <li><img src="/thalandor/iconos/slash.png" alt="" /><div><strong>Tajo</strong><span>Golpe en arco frontal. Genera ira.</span></div></li>
+              <li><img src="/thalandor/iconos/brutal.png" alt="" /><div><strong>Golpe brutal</strong><span>Gasta ira: un gran golpe al enemigo que tienes delante.</span></div></li>
+              <li><img src="/thalandor/iconos/charge.png" alt="" /><div><strong>Carga</strong><span>Te lanzas hacia el cursor y aturdes 1 s a los enemigos donde llegas.</span></div></li>
+            </ul>
+            <h4>Mejoras de clase (nivel 50) · elige 1 de 2</h4>
+            <ul class="upgrades">
+              <li><strong>Protector</strong><span>Provocar en área y Represalia. Pasivas: Postura defensiva y Último bastión.</span></li>
+              <li><strong>Berserker</strong><span>Frenesí y Ejecutar. Pasivas: Furia sangrienta y Masacre.</span></li>
+            </ul>
+          </div>
+        </details>
 
-        <article class="class-card">
-          <h3>Clérigo</h3>
-          <p class="class-desc">Cura a sus aliados y castiga a los enemigos con magia sagrada.</p>
-          <ul class="abilities">
-            <li><img src="/thalandor/iconos/smite.png" alt="" /><div><strong>Destello sagrado</strong><span>Proyectil de luz.</span></div></li>
-            <li><img src="/thalandor/iconos/heal.png" alt="" /><div><strong>Sanar</strong><span>Cura al aliado bajo el cursor o, si no hay ninguno, a ti.</span></div></li>
-            <li><img src="/thalandor/iconos/shield.png" alt="" /><div><strong>Palabra de escudo</strong><span>Escudo que absorbe daño durante 8 s, sobre el aliado bajo el cursor o sobre ti.</span></div></li>
-          </ul>
-        </article>
+        <details class="class-card">
+          <summary><span class="class-name">Clérigo</span><span class="class-role">Curación y magia sagrada</span></summary>
+          <div class="class-body">
+            <p class="class-desc">Cura a sus aliados y castiga a los enemigos con magia sagrada. Recurso: maná.</p>
+            <h4>Habilidades iniciales</h4>
+            <ul class="abilities">
+              <li><img src="/thalandor/iconos/smite.png" alt="" /><div><strong>Destello sagrado</strong><span>Proyectil de luz.</span></div></li>
+              <li><img src="/thalandor/iconos/heal.png" alt="" /><div><strong>Sanar</strong><span>Cura al aliado bajo el cursor o, si no hay ninguno, a ti.</span></div></li>
+              <li><img src="/thalandor/iconos/shield.png" alt="" /><div><strong>Palabra de escudo</strong><span>Escudo que absorbe daño durante 8 s, sobre el aliado bajo el cursor o sobre ti.</span></div></li>
+            </ul>
+            <h4>Mejoras de clase (nivel 50) · elige 1 de 2</h4>
+            <ul class="upgrades">
+              <li><strong>Sanador</strong><span>Círculo de sanación y Himno divino. Pasivas: Ángel guardián y Gracia mayor.</span></li>
+              <li><strong>Templario</strong><span>Golpe de cruzado y Consagración. Pasivas: Armadura de fe y Celo.</span></li>
+            </ul>
+          </div>
+        </details>
 
-        <article class="class-card">
-          <h3>Mago</h3>
-          <p class="class-desc">Lanza hechizos a distancia y controla a los enemigos con fuego y hielo.</p>
-          <ul class="abilities">
-            <li><img src="/thalandor/iconos/missile.png" alt="" /><div><strong>Proyectil arcano</strong><span>Proyectil mágico rápido.</span></div></li>
-            <li><img src="/thalandor/iconos/blast.png" alt="" /><div><strong>Explosión arcana</strong><span>Área pequeña en el cursor, con un breve retardo.</span></div></li>
-            <li><img src="/thalandor/iconos/blink.png" alt="" /><div><strong>Parpadeo</strong><span>Teletransporte corto hacia el cursor.</span></div></li>
-          </ul>
-        </article>
+        <details class="class-card">
+          <summary><span class="class-name">Mago</span><span class="class-role">Daño mágico a distancia y control</span></summary>
+          <div class="class-body">
+            <p class="class-desc">Lanza hechizos a distancia y controla a los enemigos con fuego y hielo. Recurso: maná.</p>
+            <h4>Habilidades iniciales</h4>
+            <ul class="abilities">
+              <li><img src="/thalandor/iconos/missile.png" alt="" /><div><strong>Proyectil arcano</strong><span>Proyectil mágico rápido.</span></div></li>
+              <li><img src="/thalandor/iconos/blast.png" alt="" /><div><strong>Explosión arcana</strong><span>Área pequeña en el cursor, con un breve retardo.</span></div></li>
+              <li><img src="/thalandor/iconos/blink.png" alt="" /><div><strong>Parpadeo</strong><span>Teletransporte corto hacia el cursor.</span></div></li>
+            </ul>
+            <h4>Mejoras de clase (nivel 50) · elige 1 de 3</h4>
+            <ul class="upgrades">
+              <li><strong>Piromante</strong><span>Columna de llamas y Meteoro. Pasivas: Combustión y Fénix.</span></li>
+              <li><strong>Criomante</strong><span>Ventisca y Bloque de hielo. Pasivas: Escalofrío y Corazón helado.</span></li>
+              <li><strong>Arcano</strong><span>Misiles arcanos y Láser arcano. Pasivas: Carga arcana y Poder puro.</span></li>
+            </ul>
+          </div>
+        </details>
 
-        <article class="class-card">
-          <h3>Arquero</h3>
-          <p class="class-desc">Dispara desde lejos, coloca trampas y esquiva con agilidad.</p>
-          <ul class="abilities">
-            <li><img src="/thalandor/iconos/shot.png" alt="" /><div><strong>Disparo</strong><span>Flecha a distancia. Mantén el botón para cargarla: más daño y alcance.</span></div></li>
-            <li><img src="/thalandor/iconos/piercing.png" alt="" /><div><strong>Disparo perforante</strong><span>Flecha que atraviesa a los enemigos en línea.</span></div></li>
-            <li><img src="/thalandor/iconos/roll.png" alt="" /><div><strong>Voltereta</strong><span>Saltas hacia atrás disparando una flecha.</span></div></li>
-          </ul>
-        </article>
+        <details class="class-card">
+          <summary><span class="class-name">Arquero</span><span class="class-role">Daño a distancia y movilidad</span></summary>
+          <div class="class-body">
+            <p class="class-desc">Dispara desde lejos, coloca trampas y esquiva con agilidad. Recurso: concentración.</p>
+            <h4>Habilidades iniciales</h4>
+            <ul class="abilities">
+              <li><img src="/thalandor/iconos/shot.png" alt="" /><div><strong>Disparo</strong><span>Flecha a distancia. Mantén el botón para cargarla: más daño y alcance.</span></div></li>
+              <li><img src="/thalandor/iconos/piercing.png" alt="" /><div><strong>Disparo perforante</strong><span>Flecha que atraviesa a los enemigos en línea.</span></div></li>
+              <li><img src="/thalandor/iconos/roll.png" alt="" /><div><strong>Voltereta</strong><span>Saltas hacia atrás disparando una flecha.</span></div></li>
+            </ul>
+            <h4>Mejoras de clase (nivel 50) · elige 1 de 2</h4>
+            <ul class="upgrades">
+              <li><strong>Francotirador</strong><span>Disparo apuntado y Ráfaga. Pasivas: Punto débil y Paciencia.</span></li>
+              <li><strong>Cazador</strong><span>Disparo múltiple y Compañero (un lobo). Pasivas: Trampero y Superviviente.</span></li>
+            </ul>
+          </div>
+        </details>
 
-        <article class="class-card">
-          <h3>Asesino</h3>
-          <p class="class-desc">Se oculta en las sombras, envenena y remata con golpes críticos.</p>
-          <ul class="abilities">
-            <li><img src="/thalandor/iconos/stab.png" alt="" /><div><strong>Cuchillada</strong><span>Golpe con dagas que genera 1 punto de combo.</span></div></li>
-            <li><img src="/thalandor/iconos/eviscerate.png" alt="" /><div><strong>Eviscerar</strong><span>Remate que gasta los puntos de combo; cuantos más, más daño.</span></div></li>
-            <li><img src="/thalandor/iconos/shadowstep.png" alt="" /><div><strong>Paso sombrío</strong><span>Te teletransportas a la espalda del enemigo bajo el cursor.</span></div></li>
-          </ul>
-        </article>
+        <details class="class-card">
+          <summary><span class="class-name">Asesino</span><span class="class-role">Cuerpo a cuerpo con sigilo</span></summary>
+          <div class="class-body">
+            <p class="class-desc">Se oculta en las sombras, envenena y remata con golpes críticos. Recurso: energía.</p>
+            <h4>Habilidades iniciales</h4>
+            <ul class="abilities">
+              <li><img src="/thalandor/iconos/stab.png" alt="" /><div><strong>Cuchillada</strong><span>Golpe con dagas que genera 1 punto de combo.</span></div></li>
+              <li><img src="/thalandor/iconos/eviscerate.png" alt="" /><div><strong>Eviscerar</strong><span>Remate que gasta los puntos de combo; cuantos más, más daño.</span></div></li>
+              <li><img src="/thalandor/iconos/shadowstep.png" alt="" /><div><strong>Paso sombrío</strong><span>Te teletransportas a la espalda del enemigo bajo el cursor.</span></div></li>
+            </ul>
+            <h4>Mejoras de clase (nivel 50) · elige 1 de 2</h4>
+            <ul class="upgrades">
+              <li><strong>Sombra</strong><span>Golpe sombrío. Pasivas: Asesino nato y Velo.</span></li>
+              <li><strong>Venenero</strong><span>Nube tóxica y Contagio. Pasivas: Toxicología y Sangre corrupta.</span></li>
+            </ul>
+          </div>
+        </details>
 
       </div>
     </div>

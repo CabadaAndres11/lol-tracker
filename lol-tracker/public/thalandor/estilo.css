@@ -138,29 +138,13 @@ body:has(#ocultas:target) #iniciales { display: none; }
 .upgrades li { padding: 14px 16px; border: 1px solid rgba(167, 141, 88, .18); background: var(--carbon); }
 .upgrades strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 600; color: var(--cream); }
 .upgrades span { display: block; font-size: .88rem; color: var(--muted); line-height: 1.5; }
-/* Protagonista y versiones */
-.protagonista { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: center; margin-bottom: 64px; }
-.prot-figure { margin: 0; border: 1px solid rgba(167, 141, 88, .3); background: var(--carbon); }
-.prot-figure img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
-.prot-text h3 { margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 2.2rem; line-height: 1.15; color: var(--cream); }
-.prot-text p:not(.label) { margin: 16px 0 0; color: var(--muted); max-width: 520px; }
-.prot-sub { margin: 0 0 22px; font-size: .68rem; font-weight: 500; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
-.versions { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
-.versions li { background: var(--carbon-2); border: 1px solid rgba(167, 141, 88, .25); text-align: center; }
-.versions img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; background: var(--carbon); }
-.versions strong { display: block; margin-top: 12px; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.35rem; color: var(--cream); }
-.versions span { display: block; padding: 4px 12px 16px; font-size: .8rem; color: var(--muted); line-height: 1.4; }
-@media (max-width: 900px) {
-  .versions { grid-template-columns: repeat(3, 1fr); }
-}
+/* Introducción y miniaturas del protagonista en cada clase */
+.page-intro { margin: 0 auto 36px; max-width: 620px; text-align: center; color: var(--muted); }
+.class-thumb { flex: 0 0 auto; width: 56px; height: 84px; object-fit: cover; border: 1px solid var(--gold-deep); background: var(--carbon); }
+.class-card summary { justify-content: flex-start; }
+.class-card .class-role { margin-left: auto; }
 @media (max-width: 600px) {
-  .protagonista { grid-template-columns: 1fr; gap: 24px; }
-  .prot-figure { max-width: 260px; margin: 0 auto; }
-  .prot-text { text-align: center; }
-  .prot-text p:not(.label) { margin-left: auto; margin-right: auto; }
-  .versions { grid-template-columns: repeat(2, 1fr); }
-}
-@media (max-width: 600px) {
+  .class-thumb { width: 44px; height: 66px; }
   .class-card summary { flex-wrap: wrap; padding: 18px 18px; }
   .class-role { margin-left: 0; text-align: left; width: 100%; order: 3; }
   .class-body { padding: 0 18px 24px; }

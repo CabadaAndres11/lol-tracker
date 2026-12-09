@@ -140,11 +140,11 @@ body:has(#ocultas:target) #iniciales { display: none; }
 .upgrades span { display: block; font-size: .88rem; color: var(--muted); line-height: 1.5; }
 /* Introducción y miniaturas del protagonista en cada clase */
 .page-intro { margin: 0 auto 36px; max-width: 620px; text-align: center; color: var(--muted); }
-.class-thumb { flex: 0 0 auto; width: 56px; height: 84px; object-fit: cover; border: 1px solid var(--gold-deep); background: var(--carbon); }
-.class-card summary { justify-content: flex-start; }
-.class-card .class-role { margin-left: auto; }
+.class-art { float: left; width: 280px; margin: 26px 34px 12px 0; }
+.class-art img { display: block; width: 100%; height: auto; }
+.class-body::after { content: ""; display: block; clear: both; }
 @media (max-width: 600px) {
-  .class-thumb { width: 44px; height: 66px; }
+  .class-art { float: none; width: 220px; margin: 22px auto 8px; }
   .class-card summary { flex-wrap: wrap; padding: 18px 18px; }
   .class-role { margin-left: 0; text-align: left; width: 100%; order: 3; }
   .class-body { padding: 0 18px 24px; }

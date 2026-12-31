@@ -209,3 +209,31 @@ body {
   .game { aspect-ratio: 1 / 1; }
   .thal-logo { width: 58%; max-width: 120px; }
 }
+
+/* ---------- Starmatch: descarga directa ---------- */
+.game-star { border-color: rgba(167, 139, 250, .5); box-shadow: 0 20px 60px rgba(0, 0, 0, .5); }
+.game-star:hover { border-color: #c4b5fd; box-shadow: 0 0 40px rgba(167, 139, 250, .35), 0 20px 60px rgba(0, 0, 0, .6); }
+.game-star .game-bg {
+  background:
+    radial-gradient(1.5px 1.5px at 18% 22%, #fff, transparent), radial-gradient(1px 1px at 72% 15%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 85% 60%, #fde68a, transparent), radial-gradient(1px 1px at 30% 78%, #fff, transparent),
+    radial-gradient(1px 1px at 55% 88%, #c4b5fd, transparent), radial-gradient(1.5px 1.5px at 8% 55%, #fff, transparent),
+    radial-gradient(ellipse 70% 55% at 50% 0%, rgba(124, 58, 237, .4), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 50% 100%, rgba(236, 72, 153, .25), transparent 70%),
+    #0b0820;
+}
+.game-star .game-name { font-family: 'Bungee', sans-serif; font-weight: 400; letter-spacing: .04em; color: #f5f3ff; text-shadow: 0 3px 0 #4c1d95; }
+.game-star .game-status { color: #c4b5fd; border-color: rgba(196, 181, 253, .5); }
+.game-star .game-cta { color: #1e1b4b; background: linear-gradient(180deg, #ede9fe, #a78bfa); border: 1px solid #6d28d9; border-radius: 999px; }
+.game-star:hover .game-cta { box-shadow: 0 0 22px rgba(167, 139, 250, .6); }
+.star-logo { filter: drop-shadow(0 8px 24px rgba(124, 58, 237, .5)); }
+/* Cinco tarjetas: 3 arriba y 2 abajo en escritorio; la quinta ocupa todo el ancho en móvil */
+@media (min-width: 801px) {
+  .games { grid-template-columns: repeat(6, 1fr); }
+  .games .game { grid-column: span 2; }
+  .games .game:nth-child(n+4) { grid-column: span 3; }
+}
+@media (max-width: 800px) {
+  .game-star { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
+  .star-logo { width: auto; height: clamp(60px, 22vw, 110px); max-width: 70%; object-fit: contain; }
+}

@@ -69,6 +69,10 @@ a { color: inherit; }
   border-radius: 2px; transition: background .25s, color .25s, border-color .25s;
 }
 .btn-primary { background: var(--gold); color: var(--carbon); border: 1px solid var(--gold); }
+.btn-primary:hover { background: var(--gold-soft); border-color: var(--gold-soft); }
+.btn-ghost { color: var(--gold-soft); border: 1px solid var(--gold); }
+.btn-ghost:hover { background: rgba(167, 141, 88, .12); }
+.btn:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
 .btn.is-disabled { opacity: .5; cursor: not-allowed; pointer-events: none; }
 
 /* Secciones */
@@ -86,7 +90,7 @@ h2 {
 .card p { margin: 0; color: var(--muted); font-size: .95rem; }
 
 /* Escenas del juego */
-.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 20px; }
 .gallery figure { margin: 0; border: 1px solid rgba(167, 141, 88, .3); background: var(--carbon-2); }
 .gallery img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .gallery figcaption { padding: 14px 18px; font-size: .7rem; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-soft); border-top: 1px solid rgba(167, 141, 88, .2); }
@@ -153,6 +157,10 @@ body:has(#ocultas:target) #iniciales { display: none; }
 .cta-box { text-align: center; padding: 80px 28px; background: linear-gradient(180deg, var(--carbon-3), var(--carbon-2)); border: 1px solid rgba(167, 141, 88, .3); }
 .cta-box p { margin: 20px auto 0; max-width: 540px; color: var(--muted); }
 .cta-box .cta-row { margin-top: 36px; }
+.pasos { max-width: 540px; margin: 28px auto 0; padding-left: 22px; text-align: left; color: var(--muted); }
+.pasos li + li { margin-top: 8px; }
+.pasos li::marker { color: var(--gold); }
+.pasos strong { font-weight: 500; color: var(--cream); }
 
 footer { padding: 34px 0 44px; text-align: center; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); border-top: 1px solid rgba(167, 141, 88, .14); }
 

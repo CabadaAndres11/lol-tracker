@@ -227,13 +227,27 @@ body {
 .game-star .game-cta { color: #1e1b4b; background: linear-gradient(180deg, #ede9fe, #a78bfa); border: 1px solid #6d28d9; border-radius: 999px; }
 .game-star:hover .game-cta { box-shadow: 0 0 22px rgba(167, 139, 250, .6); }
 .star-logo { filter: drop-shadow(0 8px 24px rgba(124, 58, 237, .5)); }
-/* Cinco tarjetas: 3 arriba y 2 abajo en escritorio; la quinta ocupa todo el ancho en móvil */
+/* Seis tarjetas: 3 × 2 en escritorio y 2 × 3 en móvil */
 @media (min-width: 801px) {
-  .games { grid-template-columns: repeat(6, 1fr); }
-  .games .game { grid-column: span 2; }
-  .games .game:nth-child(n+4) { grid-column: span 3; }
+  .games { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 800px) {
-  .game-star { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
-  .star-logo { width: auto; height: clamp(60px, 22vw, 110px); max-width: 70%; object-fit: contain; }
+  .star-logo, .cbp-logo { width: auto; height: clamp(50px, 18vw, 100px); max-width: 70%; object-fit: contain; }
 }
+@media (min-width: 801px) { .star-logo, .cbp-logo { height: clamp(48px, 15vh, 130px); width: auto; max-width: 70%; object-fit: contain; } }
+
+/* ---------- ComebackParty: descarga directa ---------- */
+.game-cbp { border-color: rgba(250, 230, 20, .5); box-shadow: 0 20px 60px rgba(0, 0, 0, .5); }
+.game-cbp:hover { border-color: #fde047; box-shadow: 0 0 40px rgba(250, 230, 20, .3), 0 20px 60px rgba(0, 0, 0, .6); }
+.game-cbp .game-bg {
+  background:
+    linear-gradient(135deg, rgba(250, 230, 20, .08) 25%, transparent 25% 50%, rgba(250, 230, 20, .08) 50% 75%, transparent 75%) 0 0 / 40px 40px,
+    radial-gradient(ellipse 70% 55% at 50% 0%, rgba(37, 99, 235, .45), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 50% 100%, rgba(250, 230, 20, .2), transparent 70%),
+    #070b16;
+}
+.game-cbp .game-name { font-family: 'Bungee', sans-serif; font-weight: 400; letter-spacing: .04em; color: #fef9c3; text-shadow: 0 3px 0 #713f12; }
+.game-cbp .game-status { color: #fde047; border-color: rgba(253, 224, 71, .5); }
+.game-cbp .game-cta { color: #111; background: linear-gradient(180deg, #fef08a, #facc15); border: 1px solid #a16207; border-radius: 4px; }
+.game-cbp:hover .game-cta { box-shadow: 0 0 22px rgba(250, 204, 21, .6); }
+.cbp-logo { border-radius: 16px; border: 2px solid #facc15; box-shadow: 0 8px 24px rgba(0, 0, 0, .6); }
